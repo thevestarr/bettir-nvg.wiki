@@ -61,4 +61,4 @@ where
 
 
 ## IR Patches
-Separate documentation page WIP
+Visit https://github.com/thevestarr/bettir-nvg/wiki/BettIR-Patches
