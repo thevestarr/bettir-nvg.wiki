@@ -74,10 +74,10 @@ Build your addon and open the game, jump in the editor/arsenal, and in the conso
 [_category, _gearClass, _slot, _previewPatch] call BettIR_Patches_fnc_openSlotTuner;
 ```
 where:
-* _category [STRING] - category of your gear (`vest`/`backpack`/`headgear`/`uniform`)
-* _gearClass [STRING] - class name of your gear, e.g. `V_PlateCarrierL_CTRG` in the above example
-* _slot [STRING] - name of the slot in the config, e.g. `Chest` in the above example
-* _previewPatch [STRING] (optional) - `CfgUnitInsignia` entry for preview, defaults to "BettIR"
+* `_category` [STRING] - category of your gear (`vest`/`backpack`/`headgear`/`uniform`)
+* `_gearClass` [STRING] - class name of your gear, e.g. `V_PlateCarrierL_CTRG` in the above example
+* `_slot` [STRING] - name of the slot in the config, e.g. `Chest` in the above example
+* `_previewPatch` [STRING] (optional) - `CfgUnitInsignia` entry for preview, defaults to "BettIR"
 
 In the case of the above example we'd run
 ```sqf
@@ -91,9 +91,9 @@ This mod does not currently have any UI for attaching patches. You can do it via
 [_unit, _category, _slot, _patch] call BettIR_Patches_fnc_setPatch;
 ```
 where:
-* _unit [OBJECT] - the unit which should receive the patch, e.g. `player`
-* _category [STRING] - category of your gear (`vest`/`backpack`/`headgear`/`uniform`)
-* _slot [STRING] - name of the slot in the config, e.g. `Chest` in the above example
-* _patch [STRING] - `CfgUnitInsignia` entry, empty string clears the slot
+* `_unit` [OBJECT] - the unit which should receive the patch, e.g. `player`
+* `_category` [STRING] - category of your gear (`vest`/`backpack`/`headgear`/`uniform`)
+* `_slot` [STRING] - name of the slot in the config, e.g. `Chest` in the above example
+* `_patch` [STRING] - `CfgUnitInsignia` entry, empty string clears the slot
 
 You can also remove a patch the same way with `BettIR_Patches_fnc_clearPatch` (except there is no `_patch` argument).
