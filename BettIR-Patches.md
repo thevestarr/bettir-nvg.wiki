@@ -17,7 +17,7 @@ class CfgUnitInsignia
     };
 };
 ```
-IR patches utilize the new `SuperExt` shader, which allows emissive maps.
+IR patches utilize the new `SuperExt` shader, which allows emissive maps. Click [here](https://github.com/thevestarr/bettir-nvg/blob/main/Addons/BettIR_Patches/data/materials/example-ir.rvmat) to see how the material is configured.
 
 ## How to add non-`CfgUnitInsignia` patches to my gear?
 Additional patches are divided in two categories: `SelectionPatches` and `AttachedPatches`
